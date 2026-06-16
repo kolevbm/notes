@@ -1,0 +1,101 @@
+cisco IE 3400
+
+FIBER OPTICS
+
+singlemode (SMF)
+   specifics: 
+      - small cores
+      - long distances (40 - 80 km) 
+      - infrared laser light 
+multimode (MMF)
+   specifics:
+      - lagre cores,
+      - short distances (300 - 2 km),
+      - infrared light 
+   Grades (optical modes):
+      - OM1:
+         bandwidth:
+            - 850nm: 200 MHz km
+            - 1300nm: 500 MHz km
+         distance:
+            - 1G: 275m
+            - 10G: 33m
+         color: 
+            orange
+            
+      - OM2: 
+         bandwidth:
+            - 850nm: 500 MHz km
+            - 1300nm: 500 MHz km
+         distance:
+            - 1G: 550 m
+            - 10G: 82 m
+         color: 
+            orange         
+      - OM3:
+         bandwidth:
+            - 850nm: 2000 MHz km
+            - 1300nm: 500 MHz km
+         distance:
+            - 1G: 1000 m
+            - 10G: 300 m
+         color: 
+            aqua   
+      - OM4:
+         bandwidth:
+            - 850nm: 4700 MHz km
+            - 1300nm: 500 MHz km
+         distance:
+            - 1G: 1000 m
+            - 10G: 550 m
+         color: 
+            aqua/violet 
+      - OM5:
+         bandwidth:
+            - 850nm: 4700 MHz km
+            - 1300nm: 500 MHz km
+         distance:
+            - 1G: 1000 m
+            - 10G: 550 m
+         color: 
+            lime green     
+   
+Fiber Connectors:
+   types:
+      SC - square push pull	
+      LC - small form factor latch
+         variants
+            Simplex, Duplex, Uniboot LC
+	   ST - bayonette twist-lock
+	   FC - threaded   
+   termination variants:
+      UPC - BLUE in color, flat with rounded corners finish
+      APC - GREEN in color, slight cut at 8 degrees
+      other:
+         pigtail: terminated on one end with a connector and left bare on the other side ready to be fusioned (sliced)
+         patch cord: fiber optic terminated at both ends with a connector 
+   reference
+      https://www.optcore.net/fiber-connector-types/
+
+Small Form-factor Pluggable Transciever (SFP transciever):
+   Classification:
+      speed:
+         - 100BASE SPF: 100Mbps and 155 Mbps
+         - 1000BASE SFP: 1000 Mbps also known as 1G or GIGABIT
+         - thers
+      media type:
+         - Copper SFP: traditional copper cable, network cables such as FTP
+         - Multimode SFP (MM SFP): OM1 OM2 OM3 OM4 OM5 cabling
+         - Singlemode SFP (SM SFP): provides the maximum link distance. Typical 10 - 20km. Can go up to 180 km
+      Distance:
+         - SFP T: typical distance 100m
+         - SFP SX: typical distance 550m 1000base-SX IEE 802.3z
+         - SFP LX: typical distance 10km IEEE 802.3z
+         - SFP EX:
+         - SFP ZX:
+         - SFP EZX:
+         - SFP BX:
+         
+   reference
+      https://www.optcore.net/what-is-sfp-module/
+   
