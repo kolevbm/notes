@@ -1,0 +1,38 @@
+# terminology translation
+
+broadband hemispherical irradiance = Global horizontal irradiance W/m^-2
+   
+incident spectral and angular distribution
+
+incident sunlight 
+   падаща слънчева светлина
+spectral distribution
+   спектрално разпределение (инфрачервена, видима, ултравиолетова светлина)   
+horizontal albedo
+   албедо - отражателна способност на дадена повърхност
+   хоризонтално албедо - количество слънчева радиация отразена от  хоризонтална подложка, спрямо общото падащо върху нея хоризонтално облъчване
+soiling mitigation
+   намаляване на замърсяването    
+direct normal irradiance 
+   пряка нормална радиация - слънчева радиация перпендикулярна на слънчевите лъчи, плоскост винаги перпендикулярна на слънчевите лъчи
+
+
+O&M operation and maintenance  
+
+# abbreviations
+POI 
+   Point Of Intersection 
+NEC
+   National Electrical Code 
+TSO
+   Transmission System Operator 
+PPC 
+   Power Plant Control
+   
+TRACKER elemetns
+   RSU
+      motors
+   NCU
+      main control unit
+KPI 
+   key performance indicators

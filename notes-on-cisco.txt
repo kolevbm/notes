@@ -1,0 +1,137 @@
+# view the MAC address-table of a Cisco Switch in the terminal
+switch> enable
+switch# show mac address-table
+
+maximum size ot etheret frame is 1518 bytes
+
+windows commands
+   ipconfig /all
+   ipconfig /displaydns
+      display cached DNS entries
+   arp -a
+   nslookup 
+      look for ip of a domain, manually query the name servers to resolve a given host name
+      example:
+         check for mail servers
+         nslookup
+         >set type=mx
+         >hec-solar.com
+linux commands
+   ip a
+      ip configuration
+   ip neigh
+      arp table
+   ip route
+      check the gateway
+      
+      
+DHCP 
+   - automates the assignment of IP addresses, subnet masks, gateways, and other IPv4 networking parameters
+   - gives the IP configuration of NIC
+ARP 
+   - automates the process for discovering the MAC address of the destination
+   - discover MAC address of an IP destination
+DNS 
+   - automates the process for discovering the IP address for a domain name
+   - translate names to numbers
+NAT 
+   - automates the translation of private and public IP addresses.
+
+
+Ethernet MTU (Maximum Transmission Unit) is 1500 bytes
+MSS (Maximum Segment Size) is MTU - (IPv4 header + TCP header)
+IPv4 header is 20 bytes
+TCP header is 20 bytes
+
+CISCO IOS
+
+Cisco cli commands:
+
+   show running-config
+      Verifies the current configuration and settings.
+
+   show interfaces
+      Verifies the interface status and displays any error messages.
+
+   show ip interface
+      Verifies the Layer 3 information of an interface
+
+   show arp
+      Verifies the list of known hosts on the local Ethernet LAN.
+   show ip route
+      Verifies the Layer 3 routing information
+
+   show protocols
+      Verifies which protocols are operational.
+
+   show version
+      Verifies the memory, interfaces, and licenses of the device.
+
+   show ip interfaces brief
+      shows a brief status and protol state of ip interfaces 
+      
+   copy running-config startup-conig
+       Save the configuration file to NVRAM
+      
+SVI switch virtual interface
+
+   Sw-Floor-1# configure terminal
+   Sw-Floor-1(config)# interface vlan 1
+   Sw-Floor-1(config-if)# ip address 192.168.1.20 255.255.255.0  //enter the ip and subnet address for the interface
+   Sw-Floor-1(config-if)# no shutdown  //enable the interface
+   Sw-Floor-1(config-if)# exit
+   Sw-Floor-1(config)# ip default-gateway 192.168.1.1
+   
+   
+   R1(config)# enable secret class    //sets password for privilaged EXEC
+   R1(config)#
+   R1(config)# line console 0
+   R1(config-line)# password cisco    //sets password for console user EXEC
+   R1(config-line)# login             // set password-protection in action
+   R1(config-line)# exit
+   R1(config)#
+   R1(config)# line vty 0 4
+   R1(config-line)# password cisco
+   R1(config-line)# login
+   R1(config-line)# transport input ssh telnet
+   R1(config-line)# exit
+   R1(config)#
+   R1(config)# service password-encryption  //enable encryption 
+   R1(config)#
+   R1# copy running-config startup-conig  // short : copy r st
+   R1(config)#
+   
+Configure SSH
+   
+   // Set the domain name to cisco.com and generate the 1024 bit rsa key.
+   S1(config)#ip domain-name cisco.com
+   S1(config)#crypto key generate rsa
+
+   The name for the keys will be: S1.cisco.com  
+   Choose the size of the key modulus in the range of 360 to 4096 for your General Purpose Keys. Choosing a key modulus greater than 512 may take a few minutes.
+
+   How many bits in the modulus [512]:1024
+
+   % Generating 1024 bit RSA keys, keys will be non-exportable...  
+   [OK] (elapsed time was 4 seconds)  
+     
+   S1(config)#  
+   *Mar 1 02:20:18.529: %SSH-5-ENABLED: SSH 1.99 has been enabled
+
+   // Create a local user admin with the password ccna. Set all vty lines to use ssh and local login for remote connections. Exit out to global configuration mode.
+   S1(config)#username admin secret ccna
+   S1(config)#line vty 0 15
+   S1(config-line)#transport input ssh
+   S1(config-line)#login local
+   S1(config-line)#exit
+
+   S1(config)#  
+   %SYS-5-CONFIG_I: Configured from console by console
+
+   // Configure S1 to use SSH 2.0.
+   S1(config)#ip ssh version 2
+
+   S1(config)#
+
+   You successfully configured SSH on all VTY lines.
+

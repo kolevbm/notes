@@ -1,0 +1,29 @@
+
+Tasks and milestones in a project
+
+   LNTP light notice to proceed
+   Full NTP
+   Engineering 
+   Procurement
+   Construction
+   Mechanical Completion
+   Commissioning
+      Cold comissioning:
+         всички възможни тестове без напрежение
+      Energisation: 
+         подаване на напрежение
+      Hot comissioning:
+         тестове под напрежение
+   Punch List
+      отстраняване на забележки 
+   PR Tests 
+      performance tests за определен период от време се проверява производителността на парка спрямо заявената в началото
+   COD comercial operation date
+   PAC provisional acceptance certificate
+      PR test ok
+   IAC intermidiate acceptance certificate
+      PR for 1 year
+   FAC Final Acceptance Certificate
+   EPC Engineering, Procurement, Construction 
+      договор до ключ
+   KPI Key Performance Indicators
