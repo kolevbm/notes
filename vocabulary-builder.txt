@@ -12,6 +12,16 @@ contractor
    изпълнител
 employer
    работодател
-   
-   
+constrained
+   ограничен
+weighted average
+   среднопретеглена стойност
+temporal
+   времеви
+discrepancies 
+   несъответствия
+ 
+
+
+# synomyns 
 recommendations and requirements ~//~ guidelines and specifications
