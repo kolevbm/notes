@@ -20,7 +20,8 @@ temporal
    времеви
 discrepancies 
    несъответствия
- 
+abrupt changes 
+   резки промени
 
 
 # synomyns 

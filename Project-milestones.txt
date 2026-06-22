@@ -13,17 +13,17 @@ Tasks and milestones in a project
       Energisation: 
          подаване на напрежение
       Hot comissioning:
-         тестове под напрежение
+         тестове под напрежение 
    Punch List
       отстраняване на забележки 
    PR Tests 
       performance tests за определен период от време се проверява производителността на парка спрямо заявената в началото
-   COD comercial operation date
-   PAC provisional acceptance certificate
+   COD comercial operation date / дата на търговска екслоатация
+   PAC provisional acceptance certificate / тест за предварително приемане (7-15 дни)
       PR test ok
-   IAC intermidiate acceptance certificate
+   IAC intermidiate acceptance certificate / тест за междинно приемане (12 месеца)
       PR for 1 year
-   FAC Final Acceptance Certificate
+   FAC Final Acceptance Certificate / тест за окончателно приемане 
    EPC Engineering, Procurement, Construction 
       договор до ключ
    KPI Key Performance Indicators
