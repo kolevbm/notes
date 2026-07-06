@@ -2,16 +2,18 @@ cisco IE 3400
 
 FIBER OPTICS
 
-singlemode (SMF)
+singlemode (SMF)  YELLOW in color
    specifics: 
-      - small cores
+      - small cores 9 micrometer
+      - single light beam
       - long distances (40 - 80 km) 
       - infrared laser light 
-multimode (MMF)
+multimode (MMF)   ORANGE in color
    specifics:
-      - lagre cores,
-      - short distances (300 - 2 km),
-      - infrared light 
+      - lagre cores up to 60 microMeters
+      - light beams at different angles
+      - short distances 500m at 10Gbps (300 - 2 km),
+      - infrared light LED
    Grades (optical modes):
       - OM1:
          bandwidth:

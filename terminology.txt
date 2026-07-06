@@ -17,7 +17,7 @@ direct normal irradiance
    пряка нормална радиация - слънчева радиация перпендикулярна на слънчевите лъчи, плоскост винаги перпендикулярна на слънчевите лъчи
 
 
-O&M operation and maintenance  
+O&M operation and maintenance  / експлоатация и поддръжка
 
 # abbreviations
 POI 
@@ -36,3 +36,12 @@ TRACKER elemetns
       main control unit
 KPI 
    key performance indicators
+   
+Status (IFR/IFI/IFC)
+   IFR
+      ?
+   IFI
+      ?
+   IFC
+      ?
+   
