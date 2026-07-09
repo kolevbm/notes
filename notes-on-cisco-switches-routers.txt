@@ -1,0 +1,57 @@
+---
+notes on switches
+
+choosing a switch:
+   - type of ports:
+      eth, fiber also the number is important
+   - speed required:
+      A 10/100 Ethernet port can only function at either 10 megabits per second (Mbps), or at 100 Mbps
+      The actual bandwidth of the attached device will be the highest common bandwidth between the NIC on the device and the switch port.
+   - expandability:
+      fixed / modular variants
+   - manageability
+      the ability to change settings for a device, add port security, monitor preformance
+      switch console
+      console port:
+         connecting here without the need of prior network configuration, with roll-over serial cable
+
+speeds and forwardinf methods:
+   - method A:
+      store and forward switching: receives the entire frame, compute the CRC and if valid forwards the frame on the specific port
+   - method B:
+      cut through switching: forwards the frame before it is entirely received, ofcourse the dest address must be obtained as a minimum
+      does not perform error checking 
+      reads the dest MAC, compare it to the switching table and forwards it to the designated port
+         - fast forward switching: lowest level of latency
+         - fragment-free switching: receives only the first 64 bytes and checks them for errors
+         
+   method A is required for a QoS analisys
+
+memory buffering on switches
+   - port based memory: frames are queued and linked to specific incoming and outgoing ports
+   - shared memory: common memory buffer
+
+duplex and speed settings:
+   tow of the most basic settings on a switch are the bandwidth and duplex settings for each individual switch port.
+   - full duplex: both end of the connection can send and receive simultaneously
+   - half-duplex: only one end of the connection can send at a time
+   Most Cisco switches and Ethernet NICs default to autonegotiation for speed and duplex. Gigabit Ethernet ports only operate in full-duplex.
+   10 -100 Mbps half or full duplex
+   > 1 Gbps full duplex
+
+Auto-MDIX (medium-dependent interface crossover)
+   A crossover cable is used when connecting like devices, and a straight-through cable is used for connecting unlike devices.
+
+access:
+   in-band: connects to the switch over network local or remotely
+   out-of-band: connects to the console port over serial communication
+   
+---
+Routers
+
+all router models are essentially computers
+   - OS
+   - CPU
+   - RAM
+   - ROM
+   - NVRAM

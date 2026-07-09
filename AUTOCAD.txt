@@ -1,0 +1,14 @@
+---
+autocad commands
+
+attsync
+   sync attributes changes of a block with current block changes
+   
+---
+ISOMETRIC
+
+SNAPSTYL:
+   0 NOMRAL 
+   1 isometric
+ORTHOMODE
+F5 TO SWITCH ISO-PLANE

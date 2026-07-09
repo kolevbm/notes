@@ -3,7 +3,7 @@ switch> enable
 switch# show mac address-table
 
 maximum size ot etheret frame is 1518 bytes
-
+---
 windows commands
    >> netstat -r   or route print
          show the routing table
@@ -29,7 +29,7 @@ linux commands
    ip route
       check the gateway
    
-      
+---      
       
 DHCP 
    - automates the assignment of IP addresses, subnet masks, gateways, and other IPv4 networking parameters
@@ -48,7 +48,7 @@ Ethernet MTU (Maximum Transmission Unit) is 1500 bytes
 MSS (Maximum Segment Size) is MTU - (IPv4 header + TCP header)
 IPv4 header is 20 bytes
 TCP header is 20 bytes
-
+---
 CISCO IOS
 
 Cisco cli commands:
@@ -140,7 +140,7 @@ Configure SSH
    S1(config)#
 
    You successfully configured SSH on all VTY lines.
-
+---
  SLAAC 
    Stateless Address Autoconfiguration
 link-local address:
@@ -166,6 +166,10 @@ multicast
 multicast special MAC address for  IPv6 NDp
    3333.FF00.000B 
 
+---
+
+# RS, RA, NS, NA NDp
+
 router solicitation
    ICMPv6 type 133
    speed up autoconfiguration
@@ -179,7 +183,6 @@ neighbout solicitation
    ICMPv6 type 135
    "who has this IPv6 address, tell me your MAC"
    multicast address (ff02::1:ffXX:XXXX, derived from the last 24 bits of the target address)
-   
 neighbour advertisement
    ICMPv6 type 136
    The response to an NS
