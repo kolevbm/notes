@@ -55,3 +55,15 @@ all router models are essentially computers
    - RAM
    - ROM
    - NVRAM
+   
+---
+Troubleshooting
+
+physical layer 
+   device power turned off
+   device power unplugged 
+   loose network cable connection
+   incorrect cable type
+   faulty network cable
+   faulty wireless access point 
+   

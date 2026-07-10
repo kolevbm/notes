@@ -1,0 +1,26 @@
+Network support and Security
+---
+Common network documentatoin includes:
+   - physical and logical network topology diagram
+   - network device documentation
+   - network performance baseline documentation
+   all network documentation should be kept in a single location
+
+types of network
+   - PAN: personam area network: connects devices within the range of an individual personam
+   - LAN: local area netwofk
+   - VLAN: Virtual LAN, segment the ports on a single switch as if it were multiple switches. This provides efficient forwarding of data by isolating traffic to only those ports where it is required.
+   - WLAN: wireless LAN 
+   - WMN: wireless mesh network, uses multiple access points to extend the WLAN
+   - CAN: campus area network, a group of interconnected LANs on a limited geographical area.
+   - MAN: metropolitan area network, spans across a city 
+   - WAN: wide area network, connects multiple networks together e.g. ISP to internet connection
+   - VPN: virtual private network: securely connect to another network over an insecure network, such as the internet.
+
+diagrams:
+  A logical network diagram shows how the devices communicate with each other and how the data is flowing through the network
+  A physical network diagram is similar to a floorplan. It shows all of the physical arrangements of the network, such as cable types, ports, server racks, and servers
+
+---
+Active Listening
+   Often in a conversation, you might find yourself thinking of what to say before the other person finishes talking. When you do this, you are not actively listening.

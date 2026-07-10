@@ -20,7 +20,9 @@ windows commands
          >hec-solar.com
    >> netsh interface ipv6 show interface 
          show the interface table in cmdline
-         
+   >> tracert    
+
+---   
 linux commands
    ip a
       ip configuration
